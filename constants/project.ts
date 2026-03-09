@@ -1,9 +1,9 @@
 export const PROJECTS = [
     {
         title: "BCIS",
-        category: "Websites",
+        category: "Website",
         description: "A web-based system designed to streamline barangay operations, manage resident data, and improve administrative efficiency.",
-        tags: ["React", "Next.js", "Tailwind CSS", "TypeScript"],
+        tags: ["React", "Next.js", "Tailwind CSS", "Neon", "Express.js"],
         image: "bcis.png",
         links: {
             demo: "https://example.com",
@@ -12,9 +12,9 @@ export const PROJECTS = [
     },
     {
         title: "CPC Chat Hub",
-        category: "Web App",
+        category: "Website",
         description: "A real-time chat application that enables anonymous conversation among different departments of CPC",
-        tags: ["Node.js", "Express", "MongoDB", "Stripe"],
+        tags: ["Node.js", "Express", "React"],
         image: "chat.png",
         links: {
             demo: "https://example.com",
@@ -22,10 +22,10 @@ export const PROJECTS = [
         },
     },
     {
-        title: "Project Gamma",
-        category: "Mobile App",
+        title: "Tonfox Rooms",
+        category: "Website",
         description: "An online platform I made for our business used for managing rooms and keeping track of the tenants' bills.",
-        tags: ["React Native", "Firebase", "Redux"],
+        tags: ["React", "Express.js", "Cloudinary" , "Neon"],
         image: "tonfox.png",
         links: {
             demo: "https://example.com",
